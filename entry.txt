@@ -1,0 +1,4 @@
+Name: Rent-a-Ghost
+Hook: You run a letting agency for haunted houses, and every ghost tenant arrives with one odd house rule you must keep -- or it sulks, and the house falls apart.
+Core loop: In the first 30 seconds you read tonight's ghost card, drag furniture to satisfy its rule, and soothe it with a tap before its patience meter empties.
+Why replay: Each run deals a new ghost, a new rule, and a new floor plan, and ghosts remember you -- the one you evicted returns with a grudge, the one you pleased returns bearing a gift.
